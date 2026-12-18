@@ -1,0 +1,85 @@
+/* Yggster's look, as one ygg-ui theme: deep purple, hot pink, a yellow main button. Every colour,
+   corner and weight is chosen here; screens only lay things out. Loaded after @mozabes/ygg-ui/styles. */
+:root {
+  color-scheme: dark;
+
+  /* ── brand ── */
+  --ygster-pink: #ff4d8d;
+  --ygster-plum: #b23ad0;
+  --ygster-mint: #22d3a6;
+  --ygster-yellow: #ffc93c;
+  --ygster-mystery: linear-gradient(120deg, #d81e68, #8a22a8);
+
+  /* ── role ramps ── */
+  --ygg-color-primary-50: var(--ygg-color-pink-50);
+  --ygg-color-primary-100: var(--ygg-color-pink-100);
+  --ygg-color-primary-200: var(--ygg-color-pink-200);
+  --ygg-color-primary-300: var(--ygg-color-pink-300);
+  --ygg-color-primary-400: #ff7aa9;
+  --ygg-color-primary-500: var(--ygster-pink);
+  --ygg-color-primary-600: #e02a70;
+  --ygg-color-primary-700: var(--ygg-color-pink-700);
+  --ygg-color-primary-800: var(--ygg-color-pink-800);
+  --ygg-color-primary-900: var(--ygg-color-pink-900);
+  --ygg-color-primary-950: var(--ygg-color-pink-950);
+  --ygg-color-success-400: var(--ygster-mint);
+  --ygg-color-danger-400: #ff7a7e;
+
+  /* ── chrome ── */
+  --ygg-body-background-color: #0b0912;
+  --ygg-body-background:
+    radial-gradient(circle at 15% -10%, #2a1f4d, transparent 50%),
+    radial-gradient(circle at 100% 10%, rgb(255 77 141 / 0.13), transparent 40%),
+    linear-gradient(160deg, #0b0912, #171029);
+  --ygg-body-color: #f5f2ff;
+  --ygg-text-strong: #ffffff;
+  --ygg-text-muted: #b3abcf;
+  --ygg-text-faint: #8f86b0;
+  --ygg-text-accent: var(--ygster-yellow);
+  --ygg-surface-base-color: #0b0912;
+  --ygg-surface-raised-color: #241c3c;
+  --ygg-surface-raised-color-hover: #30264f;
+  --ygg-surface-border-soft-color: #2a2142;
+  --ygg-panel-background-color: #1c1630;
+  --ygg-panel-border-color: #372c57;
+
+  --ygg-input-background-color: #1c1630;
+  --ygg-input-background-color-hover: #211a39;
+  --ygg-input-background-color-focus: #211a39;
+  --ygg-input-border-color: #453969;
+  --ygg-input-border-color-hover: #5c4e88;
+  --ygg-input-border-color-focus: var(--ygster-yellow);
+  --ygg-input-color: var(--ygg-body-color);
+  --ygg-input-placeholder-color: #8f86b0;
+
+  /* ── shape & type ── */
+  --ygg-font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --ygg-heading-font-weight: var(--ygg-font-weight-heavy);
+  --ygg-border-radius-small: 8px;
+  --ygg-border-radius-medium: 14px;
+  --ygg-border-radius-large: 16px;
+  --ygg-input-height-large: 3.25rem;
+
+  /* ── components ── */
+  --ygg-button-font-weight: var(--ygg-font-weight-heavy);
+  --ygg-button-border-radius: var(--ygg-border-radius-pill);
+  --ygg-button-primary-background: var(--ygster-yellow);
+  --ygg-button-primary-background-hover: #ffd566;
+  --ygg-button-primary-background-active: #f0b81f;
+  --ygg-button-primary-color: #241a02;
+  --ygg-card-shadow: 0 10px 24px -8px rgb(0 0 0 / 0.4);
+  --ygg-tabs-active-color: var(--ygster-yellow);
+  --ygg-tabs-pill-background: #1c1630;
+  --ygg-tabs-pill-active-background: #30264f;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}

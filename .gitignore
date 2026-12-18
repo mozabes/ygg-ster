@@ -1,0 +1,12 @@
+node_modules/
+dist/
+output/
+decks/*/songs.json
+decks/*/enriched.json
+decks/*/cards/
+.env
+*.p8
+
+# local backups / scratch
+.output-old-backup/
+.cards-cache-old-backup/

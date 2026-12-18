@@ -1,0 +1,12 @@
+/* The song to place: the one bright thing on the screen, so its own fill rather than a card's. */
+.mystery,
+.mystery:hover {
+  border-color: transparent;
+  background: var(--ygster-mystery);
+  color: var(--ygg-text-strong);
+  /* It is always for dragging, so a touch on it never scrolls. */
+  touch-action: none;
+}
+.grip {
+  color: inherit;
+}

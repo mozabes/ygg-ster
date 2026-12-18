@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: One Hit Wonders",
+    "count": 155,
+    "decades": { "start": 1968, "end": 2014 },
+    "prompt": "",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}

@@ -1,0 +1,27 @@
+.ring {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  border: 2px solid var(--ygster-pink);
+  border-radius: var(--ygg-border-radius-circle);
+  background: var(--ygg-surface-raised-color);
+  color: var(--ygg-text-strong);
+  font-size: var(--ygg-font-size-small);
+  font-weight: var(--ygg-font-weight-heavy);
+  font-variant-numeric: tabular-nums;
+}
+.large {
+  width: 5rem;
+  font-size: var(--ygg-font-size-large);
+}
+.correct {
+  border-color: var(--ygg-tint-success-foreground);
+  color: var(--ygg-tint-success-foreground);
+}
+.incorrect {
+  border-color: var(--ygg-tint-danger-foreground);
+  color: var(--ygg-tint-danger-foreground);
+}

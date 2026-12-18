@@ -1,0 +1,5 @@
+/* Spaced out to be read across a room. The margin balances the space after the last letter. */
+.code {
+  letter-spacing: var(--ygg-letter-spacing-looser);
+  margin-inline-end: calc(-1 * var(--ygg-letter-spacing-looser));
+}

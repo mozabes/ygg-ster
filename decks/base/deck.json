@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: Base Set",
+    "count": 297,
+    "decades": { "start": 1954, "end": 2024 },
+    "prompt": "",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}

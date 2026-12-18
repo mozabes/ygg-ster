@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: 2000s to Today",
+    "count": 250,
+    "decades": { "start": 2000, "end": 2026 },
+    "prompt": "This is an era expansion pack for a Hitster-style party game (guess the year) -- 2000s through today only. Cover all genres (pop, hip-hop, rock, R&B, country, dance/EDM, indie) the way the base set does, heavy US/American focus, but concentrated entirely in this recent window so the year guesses are harder and more precise (players have to distinguish 2007 from 2011 from 2016, not just 'the 2000s'). Favor widely recognizable mainstream hits, nothing obscure or explicit. Spread selections roughly evenly year by year across the range, not just decade by decade. Avoid picking more than 2 songs from the same artist. No duplicate songs.",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}

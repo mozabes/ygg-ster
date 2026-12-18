@@ -1,0 +1,9 @@
+.screen {
+  display: flex;
+  flex: 1;
+  padding-block: var(--ygg-spacing-x-large);
+}
+.column {
+  width: 100%;
+  min-width: 0;
+}

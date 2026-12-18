@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: Jazz / Funk / Blues",
+    "count": 150,
+    "decades": { "start": 1940, "end": 2026 },
+    "prompt": "This is a genre expansion pack for a Hitster-style party game (guess the year). Focus on jazz, funk, and blues -- e.g. Louis Armstrong, Miles Davis, Ella Fitzgerald, B.B. King, Muddy Waters, James Brown, Parliament-Funkadelic, Stevie Wonder, Earth Wind & Fire. Favor songs that are well known even outside genre-purist circles -- standards, crossover hits, and famous instrumentals people would recognize at a party. Spread selections across the decade range where each sub-genre was actually active (blues and jazz go back to the 40s; funk really starts in the late 60s/70s -- don't force funk picks into decades before it existed). Avoid picking more than 2 songs from the same artist. No duplicate songs.",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}

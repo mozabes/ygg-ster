@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: Rock and Roll",
+    "count": 171,
+    "decades": { "start": 1965, "end": 2007 },
+    "prompt": "",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}

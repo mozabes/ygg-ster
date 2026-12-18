@@ -1,0 +1,13 @@
+/* Invisible but full size: YouTube wants an embedded player of at least 200x200,
+   and a 2px player parked off-screen can be stopped mid-song. */
+.hiddenHost {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+}

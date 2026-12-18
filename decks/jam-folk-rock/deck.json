@@ -1,0 +1,17 @@
+{
+  "deck": {
+    "name": "Yggster: Jam Band / Folk / Rock",
+    "count": 150,
+    "decades": { "start": 1940, "end": 2026 },
+    "prompt": "This is a genre expansion pack for a Hitster-style party game (guess the year). Focus on jam band, folk, folk-rock, singer-songwriter, classic rock, and roots/Americana-rock -- e.g. Grateful Dead, Dylan, CSNY, Allman Brothers, Phish, Simon & Garfunkel, Fleetwood Mac, Tom Petty. Favor songs that are well known to fans of this scene even if not mainstream top-40 hits, but avoid anything totally obscure -- people at a party should have a fighting chance of recognizing it. Spread selections across the decade range where this genre is actually active (it will skew toward the 60s-90s, and that's fine -- don't force even coverage into eras where the genre barely existed). Avoid picking more than 2 songs from the same artist. No duplicate songs.",
+    "provider": "youtube-music"
+  },
+  "layout": {
+    "pageSize": "letter",
+    "columns": 3,
+    "rows": 5,
+    "marginIn": 0.4,
+    "gutterIn": 0.15,
+    "flipAxis": "long-edge"
+  }
+}
