@@ -5,8 +5,7 @@ a music provider resolves each one to a scannable link, and the tool renders
 double-sided SVG sheets (song info on one side, QR code on the other) that
 line up when printed front/back and cut into cards.
 
-Lives at `~/Yggdrasil/Projects/ygg-games/Yggster` ([mozabes/ygg-ster](https://github.com/mozabes/ygg-ster)).
-Hosted at `ygg-ster.mikeobrien.io` by `~/Yggdrasil/Projects/ygg-platform`.
+Play it at [ygg-ster.mikeobrien.io](https://ygg-ster.mikeobrien.io).
 
 ## Setup
 

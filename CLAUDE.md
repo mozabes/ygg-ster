@@ -10,10 +10,9 @@ to a scannable streaming link -> the tool renders double-sided SVG sheets
 (song info on one side, QR code on the back) sized to line up when printed
 front/back and cut into cards.
 
-Lives at `~/Yggdrasil/Projects/ygg-games/Yggster` (public repo mozabes/ygg-ster). Parent maps:
-`~/Yggdrasil/CLAUDE.md` and `../CLAUDE.md`. Hosting (nginx vhost, systemd units for the
-game-server and redirect server) is in `~/Yggdrasil/Projects/ygg-platform`, which hardcodes
-this path.
+Public repo mozabes/ygg-ster. Parent maps: `../../../CLAUDE.md` and `../CLAUDE.md`. Hosting (nginx vhost, systemd units for the
+game-server and redirect server) is in `../../ygg-platform`, which hardcodes
+this folder's path.
 
 ## Commands
 
